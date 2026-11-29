@@ -1,0 +1,47 @@
+BANKING MANAGEMENT SYSTEM
+College Project Report — Python Backend with Web Frontend
+
+Student Name: ______________________________
+Roll Number: ________________________________
+Class / Semester: ___________________________
+Submitted To: _______________________________
+College: ____________________________________
+
+1. INTRODUCTION
+The Banking Management System is a web-based educational application. The user interface is developed using HTML, CSS and JavaScript. The backend is developed in Python using Flask, and SQLite is used to store customer accounts and transaction records.
+
+2. OBJECTIVES
+• Create customer bank accounts.
+• Deposit and withdraw money.
+• Prevent withdrawals greater than the available balance.
+• Display account balances and transaction history.
+• Generate a summary of deposits, withdrawals and account balances.
+• Understand communication between a web frontend and Python backend.
+
+3. TECHNOLOGIES
+HTML, CSS and JavaScript are used for the frontend.
+Python and Flask handle server-side operations and API requests.
+SQLite stores account and transaction data persistently.
+
+4. MODULES
+Account Creation: Stores a customer name and generates an account number.
+Deposit: Adds a positive amount to the selected account.
+Withdrawal: Checks available funds before reducing the balance.
+Transaction History: Lists transactions with account, type, amount and date.
+Summary: Calculates account count, transaction count, deposits, withdrawals and combined balance.
+
+5. HOW TO RUN
+Install Python, install dependencies with `py -m pip install -r requirements.txt`, run `py app.py`, then open `http://127.0.0.1:5000` in a browser.
+
+6. TEST CASES
+Create account: A unique account number should be returned.
+Deposit Rs. 1,000: Balance should become Rs. 1,000.
+Withdraw Rs. 250: Balance should become Rs. 750.
+Withdraw Rs. 900 from a Rs. 750 balance: The system should reject the transaction.
+Refresh/restart: SQLite records should remain stored.
+
+7. CONCLUSION
+This project demonstrates frontend-backend integration. It combines web technologies with Python server-side programming and database operations.
+
+8. LIMITATIONS
+This is a learning simulation. It does not provide authentication, encryption or production banking safeguards. Do not use real financial or personal information.
