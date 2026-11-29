@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Banking Management System — Python Backend
 
 A college-level educational project using:
@@ -38,3 +39,6 @@ Create a sample account, deposit Rs. 1,000, withdraw Rs. 250, view the remaining
 
 ## Important
 This is a classroom simulation, not production banking software. It does not include secure user login, encryption, or banking-grade security. Use only fictional sample data.
+=======
+# Banking-System
+>>>>>>> 8939d514f521eb1b4319ece275a69a9c5bb1016c
