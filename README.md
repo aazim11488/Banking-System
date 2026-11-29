@@ -1,44 +1,164 @@
-<<<<<<< HEAD
-# Banking Management System — Python Backend
+# 🏦 Banking Management System
 
-A college-level educational project using:
-- Frontend: HTML, CSS, JavaScript
-- Backend: Python with Flask
-- Database: SQLite
+A web-based Banking Management System developed using **Python, Flask, SQLite, HTML, CSS, and JavaScript**. This project allows users to create bank accounts, deposit money, withdraw money, view transaction history, and monitor account balances.
 
-## Run in VS Code (Windows)
-1. Install Python 3.
-2. Extract this ZIP and open this folder in VS Code.
-3. Open Terminal → New Terminal.
-4. (Recommended) Create a virtual environment:
-   `py -m venv .venv`
-5. Activate it:
-   PowerShell: `.venv\Scripts\Activate.ps1`
-   If PowerShell blocks activation, use Command Prompt:
-   `.venv\Scripts\activate.bat`
-6. Install Flask:
-   `py -m pip install -r requirements.txt`
-7. Start the backend:
-   `py app.py`
-8. Open your browser at `http://127.0.0.1:5000`.
+## 🚀 Features
 
-Do not double-click index.html for this version. Open the local Flask address above so the frontend can communicate with the Python backend.
+- Create new customer bank accounts
+- Automatically generate account numbers
+- Deposit money into accounts
+- Withdraw money from accounts
+- Prevent withdrawals when the balance is insufficient
+- View account details and balances
+- View transaction history
+- Display banking summary and statistics
+- Store account and transaction records using SQLite
 
-## Database
-The file `banking.db` is created automatically in this folder on first run. SQLite stores accounts and transactions persistently.
+## 🛠️ Technologies Used
 
-## Demonstration
-Create a sample account, deposit Rs. 1,000, withdraw Rs. 250, view the remaining Rs. 750 balance and inspect transaction history and summary.
+| Technology | Purpose |
+|---|---|
+| Python | Backend programming |
+| Flask | Web framework |
+| SQLite | Database management |
+| HTML | Webpage structure |
+| CSS | Website styling |
+| JavaScript | Frontend functionality |
 
-## Main backend routes
-- `GET /api/accounts` — list accounts
-- `POST /api/accounts` — create an account
-- `GET /api/transactions` — list transactions
-- `POST /api/transactions` — deposit or withdraw
-- `GET /api/summary` — totals
+## 📂 Project Structure
 
-## Important
-This is a classroom simulation, not production banking software. It does not include secure user login, encryption, or banking-grade security. Use only fictional sample data.
-=======
-# Banking-System
->>>>>>> 8939d514f521eb1b4319ece275a69a9c5bb1016c
+```text
+Banking-Management-System/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── Project_Report.txt
+├── .gitignore
+│
+└── static/
+    ├── index.html
+    ├── style.css
+    └── script.js
+```
+
+The `banking.db` database file is generated automatically when the application runs for the first time.
+
+## ⚙️ Installation and Setup
+
+Follow these steps to run the project on your local computer.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/aazim11488/Banking-System.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd Banking-System
+```
+
+### 3. Create a Virtual Environment
+
+```bash
+py -m venv .venv
+```
+
+### 4. Activate the Virtual Environment
+
+For Windows PowerShell:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+If PowerShell blocks script execution, run:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
+```
+
+Then activate the environment again:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+For Windows Command Prompt:
+
+```cmd
+.venv\Scripts\activate.bat
+```
+
+### 5. Install Required Dependencies
+
+```bash
+py -m pip install -r requirements.txt
+```
+
+### 6. Run the Application
+
+```bash
+py app.py
+```
+
+### 7. Open the Application in Your Browser
+
+Visit:
+
+```text
+http://127.0.0.1:5000
+```
+
+Your Banking Management System should now be running successfully!
+
+**Important:** Do not open `index.html` directly. Run the Flask application and access it through the local server address.
+
+## 🗄️ Database
+
+This project uses SQLite to store customer accounts and transaction records.
+
+The database is automatically initialized when you run `app.py` for the first time.
+
+Database tables:
+
+- `accounts` – Stores customer account information and balances.
+- `transactions` – Stores deposit and withdrawal records.
+
+## 🔗 API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/accounts` | Get all accounts |
+| POST | `/api/accounts` | Create a new account |
+| GET | `/api/transactions` | Get transaction history |
+| POST | `/api/transactions` | Deposit or withdraw money |
+| GET | `/api/summary` | Get banking summary |
+
+## 🧪 Sample Testing
+
+Try the following operations:
+
+1. Create a new customer account.
+2. Deposit ₹1,000.
+3. Withdraw ₹250.
+4. Check the remaining balance: ₹750.
+5. Try withdrawing ₹900. The system should reject the transaction due to insufficient balance.
+
+## 🔒 Security Notice
+
+This project is developed for educational and learning purposes only. It is not production-ready banking software and does not implement banking-grade authentication, encryption, or security safeguards.
+
+Use only fictional customer information and sample financial data.
+
+## 👨‍💻 Author
+
+**Aazim Mushtaq**
+
+GitHub: https://github.com/aazim11488
+
+---
+
+⭐ If you find this project useful, consider giving it a star on GitHub!
